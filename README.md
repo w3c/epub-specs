@@ -53,6 +53,10 @@ Use the standard fork, branch, and pull request workflow to propose changes to t
 
 Editorial changes that improve the readability of the spec or correct spelling or grammatical mistakes are welcome.
 
+If you have a question or topic where you are looking for information to determine whether something is an issue in the specifications, we recommend opening a [discussion thread](https://github.com/w3c/epub-specs/discussions). If you have found what you believe to be a bug or issue in the specifications, please open an [issue](https://github.com/w3c/epub-specs/issues). 
+
+We ask if you are using AI or LLMs to review our specifications or to create issues that you include a disclaimer of its use and what model was used. If using AI or LLMs to review responses to comments, we also ask that you frame comments in your own voice.
+
 Please read [CONTRIBUTING.md](CONTRIBUTING.md), about licensing contributions.
 
 ## Historical Records
