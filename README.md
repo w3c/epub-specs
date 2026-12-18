@@ -53,6 +53,14 @@ Use the standard fork, branch, and pull request workflow to propose changes to t
 
 Editorial changes that improve the readability of the spec or correct spelling or grammatical mistakes are welcome.
 
+To help keep our repository organized, please choose the appropriate channel before posting:
+
+We ask if you are using AI or LLMs to review our specifications or to create issues please state that an AI tool was used and specify the model using a declaration like: `Drafted with help from [Model Name and Version]`. If using AI or LLMs to review or respond to comments, we also ask that you frame responses in your own voice.
+
+If AI is used only to translate your own text into English, a short note such as `Translated from [language] using [Model]` is sufficient.
+
+- **Report a confirmed error or bug:** Open a [GitHub Issue](https://github.com/w3c/epub-specs/issues) to report a specific problem or defect in the specifications.
+
 Please read [CONTRIBUTING.md](CONTRIBUTING.md), about licensing contributions.
 
 ## Historical Records
